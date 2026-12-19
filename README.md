@@ -13,7 +13,6 @@
 ---
 
 ```bash
-$ whoami
 ▸ Full-Stack Developer
 ▸ CS @ Concordia University
 ▸ Currently obsessing over: Python, DSA & SQL

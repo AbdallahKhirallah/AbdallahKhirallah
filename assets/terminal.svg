@@ -1,0 +1,51 @@
+cat > assets/terminal.svg << 'EOF'
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 252" role="img" aria-labelledby="t">
+  <title id="t">Full-Stack Developer. CS @ Concordia University. Currently obsessing over: Python, DSA &amp; DevOps</title>
+  <defs>
+    <linearGradient id="edge">
+      <stop offset="0" stop-color="#9AD6FB" stop-opacity=".15"/>
+      <stop offset=".5" stop-color="#9AD6FB" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#9AD6FB" stop-opacity=".15"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="900" height="252" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font: 400 22px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #c9d1d9; }
+    .b { fill: #9AD6FB; }
+    .bar { font-size: 15px; fill: #aaa; text-anchor: middle; }
+    .line { animation: type 1s steps(30) both; }
+    .n1 { animation-delay: .6s; }
+    .n2 { animation-delay: 1.8s; }
+    .n3 { animation-delay: 3s; animation-duration: 1.5s; }
+    .prompt { animation: show .01s 4.7s both; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+    @keyframes show { from { opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="252" fill="#0d1117"/>
+    <rect width="900" height="42" fill="#1a1a2e"/>
+  </g>
+  <rect x=".75" y=".75" width="898.5" height="250.5" rx="11.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <g fill="#9AD6FB">
+    <circle cx="26" cy="21" r="6" opacity=".9"/>
+    <circle cx="47" cy="21" r="6" opacity=".55"/>
+    <circle cx="68" cy="21" r="6" opacity=".28"/>
+  </g>
+  <text x="450" y="26" class="bar">bash</text>
+
+  <text x="32" y="88" class="line n1"><tspan class="b">▸</tspan> Full-Stack Developer</text>
+  <text x="32" y="128" class="line n2"><tspan class="b">▸</tspan> CS @ <tspan class="b">Concordia University</tspan></text>
+  <text x="32" y="168" class="line n3"><tspan class="b">▸</tspan> Currently obsessing over: <tspan class="b">Python</tspan>, <tspan class="b">DSA</tspan> &amp; <tspan class="b">DevOps</tspan></text>
+  <g class="prompt">
+    <text x="32" y="212" class="b">$</text>
+    <rect class="cursor" x="58" y="194" width="12" height="23" fill="#9AD6FB"/>
+  </g>
+</svg>
+EOF
+git add assets/terminal.svg
+git commit -m "add terminal svg"
+git push

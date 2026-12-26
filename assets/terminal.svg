@@ -46,6 +46,3 @@ cat > assets/terminal.svg << 'EOF'
   </g>
 </svg>
 EOF
-git add assets/terminal.svg
-git commit -m "add terminal svg"
-git push

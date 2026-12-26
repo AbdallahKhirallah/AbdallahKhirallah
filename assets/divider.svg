@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 10">
+  <defs>
+    <linearGradient id="line">
+      <stop offset="0" stop-color="#9AD6FB" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#9AD6FB" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#9AD6FB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse">
+      <stop offset="0" stop-color="#9AD6FB" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9AD6FB"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pulse { transform: translateX(-160px); animation: run 5s ease-in-out infinite; }
+    @keyframes run { from { transform: translateX(-160px); } to { transform: translateX(920px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect y="4.5" width="900" height="1" fill="url(#line)"/>
+  <rect class="pulse" y="4" width="150" height="2" rx="1" fill="url(#pulse)"/>
+</svg>

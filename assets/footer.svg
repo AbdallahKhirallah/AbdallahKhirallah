@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100">
+  <defs>
+    <linearGradient id="bg">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="900" height="100" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .w1 { animation: drift 18s linear infinite; }
+    .w2 { animation: drift 12s linear infinite reverse; }
+    .w3 { animation: drift 8s linear infinite; }
+    @keyframes drift { to { transform: translateX(-600px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="900" height="100" fill="url(#bg)"/>
+    <g fill="#9AD6FB">
+      <path class="w1" opacity=".12" d="M0 48Q150 13 300 48T600 48T900 48T1200 48T1500 48V100H0Z"/>
+      <path class="w2" opacity=".2" d="M0 65Q150 39 300 65T600 65T900 65T1200 65T1500 65V100H0Z"/>
+      <path class="w3" opacity=".55" d="M0 83Q150 67 300 83T600 83T900 83T1200 83T1500 83V100H0Z"/>
+    </g>
+  </g>
+</svg>

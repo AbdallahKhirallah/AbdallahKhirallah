@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t">
+  <title id="t">Abdallah Khirallah, Junior Developer | Problem Solver</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#9AD6FB" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#9AD6FB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#9AD6FB" stroke-opacity=".09"/>
+    </pattern>
+    <mask id="gridMask"><rect width="900" height="270" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="900" height="330" rx="12"/></clipPath>
+    <clipPath id="nameClip">
+      <text x="450" y="112" class="name">Abdallah Khirallah</text>
+    </clipPath>
+  </defs>
+  <style>
+    .name { font: 700 60px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; text-anchor: middle; letter-spacing: -.5px; }
+    .role { font: 400 22px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #aaa; }
+    .mono { font: 500 21px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9AD6FB; }
+    .caret { fill: #9AD6FB; opacity: 0; }
+
+    .rise  { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+    .late  { animation-delay: .35s; }
+    .rule  { transform-origin: 450px 0; animation: draw 1.1s .6s cubic-bezier(.2,.7,.2,1) both; }
+    .sheen { transform: translateX(-300px); animation: sweep 7s 1.5s ease-in-out infinite; }
+    .glow  { animation: breathe 8s ease-in-out infinite; }
+    .w1 { animation: drift 18s linear infinite; }
+    .w2 { animation: drift 12s linear infinite reverse; }
+    .w3 { animation: drift 8s linear infinite; }
+    .l1 { animation: type1 11s 1.2s infinite both; }
+    .l2 { animation: type2 11s 1.2s infinite both; }
+    .c1 { animation: caret1 11s 1.2s infinite both; }
+    .c2 { animation: caret2 11s 1.2s infinite both; }
+
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+    @keyframes draw { from { transform: scaleX(0); } }
+    @keyframes sweep { 0% { transform: translateX(-300px); } 45%, 100% { transform: translateX(950px); } }
+    @keyframes breathe { 50% { opacity: .45; } }
+    @keyframes drift { to { transform: translateX(-600px); } }
+    @keyframes type1 {
+      0% { clip-path: inset(0 100% 0 0); opacity: 1; animation-timing-function: steps(27); }
+      18%, 92% { clip-path: inset(0 0 0 0); opacity: 1; }
+      97%, 100% { clip-path: inset(0 0 0 0); opacity: 0; }
+    }
+    @keyframes type2 {
+      0%, 20% { clip-path: inset(0 100% 0 0); opacity: 1; animation-timing-function: steps(16); }
+      31%, 92% { clip-path: inset(0 0 0 0); opacity: 1; }
+      97%, 100% { clip-path: inset(0 0 0 0); opacity: 0; }
+    }
+    @keyframes caret1 {
+      0% { opacity: 1; transform: translateX(0); animation-timing-function: steps(27); }
+      18% { opacity: 1; transform: translateX(351px); }
+      19.9% { opacity: 1; transform: translateX(351px); }
+      20%, 100% { opacity: 0; transform: translateX(351px); }
+    }
+    @keyframes caret2 {
+      0%, 19.9% { opacity: 0; transform: translateX(0); }
+      20% { opacity: 1; transform: translateX(0); animation-timing-function: steps(16); }
+      31%, 92% { opacity: 1; transform: translateX(208px); }
+      97%, 100% { opacity: 0; transform: translateX(208px); }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="330" fill="url(#bg)"/>
+    <rect width="900" height="270" fill="url(#grid)" mask="url(#gridMask)"/>
+    <ellipse class="glow" cx="450" cy="105" rx="400" ry="150" fill="url(#glow)"/>
+
+    <g class="rise">
+      <text x="450" y="112" class="name" fill="#9AD6FB">Abdallah Khirallah</text>
+      <g clip-path="url(#nameClip)"><rect class="sheen" y="40" width="220" height="100" fill="url(#sheen)"/></g>
+    </g>
+    <rect class="rule" x="390" y="134" width="120" height="2" rx="1" fill="#9AD6FB"/>
+    <text x="450" y="172" class="role rise late">Junior Developer | Problem Solver</text>
+
+    <text x="274.5" y="218" class="mono l1" textLength="351">I turn curiosity into code,</text>
+    <text x="346" y="248" class="mono l2" textLength="208">Always learning.</text>
+    <rect class="caret c1" x="277" y="200" width="2.5" height="23"/>
+    <rect class="caret c2" x="349" y="230" width="2.5" height="23"/>
+
+    <g fill="#9AD6FB">
+      <path class="w1" opacity=".12" d="M0 285Q150 250 300 285T600 285T900 285T1200 285T1500 285V330H0Z"/>
+      <path class="w2" opacity=".2" d="M0 298Q150 272 300 298T600 298T900 298T1200 298T1500 298V330H0Z"/>
+      <path class="w3" opacity=".55" d="M0 314Q150 298 300 314T600 314T900 314T1200 314T1500 314V330H0Z"/>
+    </g>
+  </g>
+</svg>

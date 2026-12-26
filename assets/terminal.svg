@@ -1,4 +1,3 @@
-cat > assets/terminal.svg << 'EOF'
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 252" role="img" aria-labelledby="t">
   <title id="t">Full-Stack Developer. CS @ Concordia University. Currently obsessing over: Python, DSA &amp; DevOps</title>
   <defs>
@@ -45,4 +44,3 @@ cat > assets/terminal.svg << 'EOF'
     <rect class="cursor" x="58" y="194" width="12" height="23" fill="#9AD6FB"/>
   </g>
 </svg>
-EOF
